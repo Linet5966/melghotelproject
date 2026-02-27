@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services - Melg Hotel</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 1rem 0;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+        
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 30px;
+            transition: opacity 0.3s ease;
+        }
+        
+        nav a:hover {
+            opacity: 0.8;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+        
+        h1 {
+            text-align: center;
+            color: #667eea;
+            margin-bottom: 50px;
+            font-size: 40px;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+        
+        .service-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+        
+        .service-icon {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+            font-size: 50px;
+        }
+        
+        .service-content {
+            padding: 25px;
+        }
+        
+        .service-content h3 {
+            color: #764ba2;
+            margin-bottom: 15px;
+            font-size: 22px;
+        }
+        
+        .service-content p {
+            color: #666;
+            margin-bottom: 15px;
+            font-size: 14px;
+        }
+        
+        .service-hours {
+            background: #f5f5f5;
+            padding: 10px;
+            border-left: 4px solid #667eea;
+            font-size: 13px;
+            color: #555;
+        }
+        
+        .features-section {
+            background: #f9f9f9;
+            padding: 40px 20px;
+            margin: 60px 0;
+            border-radius: 10px;
+        }
+        
+        .features-title {
+            text-align: center;
+            color: #667eea;
+            font-size: 32px;
+            margin-bottom: 40px;
+        }
+        
+        .features-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        
+        .feature-item {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        
+        .feature-item h4 {
+            color: #764ba2;
+            margin-bottom: 10px;
+        }
+        
+        .contact-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        
+        .contact-section h2 {
+            margin-bottom: 20px;
+        }
+        
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .contact-info div {
+            padding: 15px;
+        }
+        
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">🏨 Melg Hotel</div>
+            <div>
+                <a href="/">Home</a>
+                <a href="/booking">Booking</a>
+                <a href="/services">Services</a>
+                <a href="/food-drinks">Food & Drinks</a>
+                <a href="/login">Login</a>
+            </div>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h1>Our Premium Services</h1>
+        
+        <div class="services-grid">
+            <!-- Concierge -->
+            <div class="service-card">
+                <div class="service-icon">🎧</div>
+                <div class="service-content">
+                    <h3>Concierge Service</h3>
+                    <p>Our dedicated concierge team is ready to assist with restaurant reservations, event planning, theatre tickets, and local recommendations.</p>
+                    <div class="service-hours">Available: 24/7</div>
+                </div>
+            </div>
+
+            <!-- Spa & Wellness -->
+            <div class="service-card">
+                <div class="service-icon">💆</div>
+                <div class="service-content">
+                    <h3>Spa & Wellness</h3>
+                    <p>Indulge in our full-service spa featuring massages, facials, body treatments, and a state-of-the-art fitness center.</p>
+                    <div class="service-hours">Available: 8 AM - 10 PM</div>
+                </div>
+            </div>
+
+            <!-- Room Service -->
+            <div class="service-card">
+                <div class="service-icon">🍽️</div>
+                <div class="service-content">
+                    <h3>Room Service</h3>
+                    <p>24-hour in-room dining service with a selection of international and local cuisine. Order through your room phone or digital menu.</p>
+                    <div class="service-hours">Available: 24/7</div>
+                </div>
+            </div>
+
+            <!-- Business Center -->
+            <div class="service-card">
+                <div class="service-icon">💼</div>
+                <div class="service-content">
+                    <h3>Business Center</h3>
+                    <p>Fully equipped meeting rooms, high-speed internet, printing services, and professional meeting facilities for corporate events.</p>
+                    <div class="service-hours">Available: 24/7</div>
+                </div>
+            </div>
+
+            <!-- Housekeeping -->
+            <div class="service-card">
+                <div class="service-icon">🧹</div>
+                <div class="service-content">
+                    <h3>Housekeeping</h3>
+                    <p>Professional housekeeping staff ensures your room is immaculate. Daily turndown service and express cleaning available.</p>
+                    <div class="service-hours">Available: 6 AM - 11 PM</div>
+                </div>
+            </div>
+
+            <!-- Transportation -->
+            <div class="service-card">
+                <div class="service-icon">🚗</div>
+                <div class="service-content">
+                    <h3>Transportation</h3>
+                    <p>Airport transfers, city tours, and private car services. Our professional drivers ensure safe and comfortable travel.</p>
+                    <div class="service-hours">Available: 24/7</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Additional Features -->
+        <div class="features-section">
+            <h2 class="features-title">Additional Amenities</h2>
+            <div class="features-list">
+                <div class="feature-item">
+                    <h4>🌊 Swimming Pool</h4>
+                    <p>Olympic-sized heated pool with poolside bar service</p>
+                </div>
+                <div class="feature-item">
+                    <h4>📚 Library</h4>
+                    <p>Quiet reading space with diverse collection of books</p>
+                </div>
+                <div class="feature-item">
+                    <h4>🎮 Game Room</h4>
+                    <p>Entertainment hub with gaming and recreation facilities</p>
+                </div>
+                <div class="feature-item">
+                    <h4>🎵 Live Music</h4>
+                    <p>Evening entertainment in our lounge bar</p>
+                </div>
+                <div class="feature-item">
+                    <h4>📶 Free Wi-Fi</h4>
+                    <p>High-speed internet throughout the hotel</p>
+                </div>
+                <div class="feature-item">
+                    <h4>🅿️ Parking</h4>
+                    <p>Secure underground parking facilities available</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact Section -->
+        <div class="contact-section">
+            <h2>Need More Information?</h2>
+            <p>Contact us to learn more about our services or to make special arrangements</p>
+            <div class="contact-info">
+                <div>
+                    <strong>Phone</strong><br>
+                    +1 (555) 123-4567
+                </div>
+                <div>
+                    <strong>Email</strong><br>
+                    info@melghotel.com
+                </div>
+                <div>
+                    <strong>Address</strong><br>
+                    123 Hotel Street, City Center
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Melg Hotel. All rights reserved.</p>
+    </footer>
+</body>
+</html>

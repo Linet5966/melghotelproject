@@ -1,0 +1,6 @@
+com\melghotel\controller\HomepageController.class
+com\melghotel\controller\ServicePageController.class
+com\melghotel\controller\FoodDrinksController.class
+com\melghotel\controller\LoginController.class
+com\melghotel\controller\BookingController.class
+com\melghotel\MelgHotelApplication.class
