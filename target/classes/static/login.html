@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Melg Hotel</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body style="background: linear-gradient(135deg, #1e5f4a 0%, #2a7d63 100%); min-height: 100vh; display: flex; flex-direction: column; padding-top: 70px;">
+    <header>
+        <nav>
+            <div class="logo">🏨 Melg Hotel</div>
+        </nav>
+    </header>
+
+    <div class="login-container">
+        <div class="login-box">
+            <h2>Welcome Back</h2>
+            <p class="subtitle">Sign in to your Melg Hotel account</p>
+
+            <div class="error-message" id="errorMessage"></div>
+
+            <form id="loginForm">
+                <div class="form-group form-group-full">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                </div>
+
+                <div class="form-group form-group-full">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                </div>
+
+                <div class="remember-me">
+                    <input type="checkbox" id="remember" name="remember">
+                    <label for="remember">Remember me</label>
+                </div>
+
+                <div class="forgot-password">
+                    <a href="#forgot">Forgot your password?</a>
+                </div>
+
+                <button type="submit" class="btn btn-full">Sign In</button>
+            </form>
+
+            <div class="signup-section">
+                Don't have an account? <a href="#signup">Create one now</a>
+            </div>
+
+            <div class="social-login">
+                <p>Or sign in with</p>
+                <div class="social-buttons">
+                    <button class="social-btn">🔵 Facebook</button>
+                    <button class="social-btn">⚪ Google</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer style="background: transparent; padding: 20px; margin-top: auto;">
+        <a href="index.html">Home</a>
+        <a href="booking.html">Booking</a>
+        <a href="services.html">Services</a>
+        <a href="food-drinks.html">Food & Drinks</a>
+        <p>&copy; 2026 Melg Hotel. All rights reserved.</p>
+    </footer>
+
+    <script>
+        document.getElementById('loginForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+            const errorMessage = document.getElementById('errorMessage');
+            
+            if (email && password) {
+                console.log('Login attempt:', { email, password });
+                alert('Login successful! Welcome to Melg Hotel.');
+                this.reset();
+            } else {
+                errorMessage.textContent = 'Please fill in all fields';
+                errorMessage.style.display = 'block';
+            }
+        });
+        
+        document.querySelectorAll('input').forEach(input => {
+            input.addEventListener('focus', function() {
+                document.getElementById('errorMessage').style.display = 'none';
+            });
+        });
+    </script>
+</body>
+</html>

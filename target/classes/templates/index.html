@@ -3,173 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Melg Hotel - Your Perfect Stay Awaits</title>
+    <title>Melg Hotel - Luxury Family Accommodations</title>
     <link rel="stylesheet" href="/css/style.css">
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            color: #333;
-            line-height: 1.6;
-        }
-        
-        header {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            padding: 1rem 0;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-        }
-        
-        nav {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 0 20px;
-        }
-        
-        .logo {
-            font-size: 28px;
-            font-weight: bold;
-            letter-spacing: 2px;
-        }
-        
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin-left: 30px;
-            transition: opacity 0.3s ease;
-        }
-        
-        nav a:hover {
-            opacity: 0.8;
-            text-decoration: underline;
-        }
-        
-        .hero {
-            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><rect fill="%23667eea" width="1200" height="600"/></svg>');
-            background-size: cover;
-            background-position: center;
-            color: white;
-            padding: 150px 20px;
-            text-align: center;
-        }
-        
-        .hero h1 {
-            font-size: 48px;
-            margin-bottom: 20px;
-            animation: fadeInDown 0.8s ease;
-        }
-        
-        .hero p {
-            font-size: 20px;
-            margin-bottom: 30px;
-            animation: fadeInUp 0.8s ease 0.2s both;
-        }
-        
-        .btn {
-            display: inline-block;
-            padding: 12px 30px;
-            background-color: #764ba2;
-            color: white;
-            text-decoration: none;
-            border-radius: 5px;
-            transition: background-color 0.3s ease;
-            margin: 10px;
-            border: none;
-            cursor: pointer;
-            font-size: 16px;
-        }
-        
-        .btn:hover {
-            background-color: #667eea;
-        }
-        
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 60px 20px;
-        }
-        
-        .section-title {
-            text-align: center;
-            font-size: 36px;
-            margin-bottom: 50px;
-            color: #667eea;
-        }
-        
-        .features {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 30px;
-            margin-bottom: 60px;
-        }
-        
-        .feature-card {
-            background: white;
-            padding: 30px;
-            border-radius: 10px;
-            text-align: center;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
-        
-        .feature-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
-        }
-        
-        .feature-card h3 {
-            color: #764ba2;
-            margin-bottom: 15px;
-            font-size: 22px;
-        }
-        
-        .feature-card p {
-            color: #666;
-            font-size: 14px;
-        }
-        
-        footer {
-            background-color: #333;
-            color: white;
-            text-align: center;
-            padding: 30px 20px;
-            margin-top: 60px;
-        }
-        
-        footer p {
-            margin: 10px 0;
-        }
-        
-        @keyframes fadeInDown {
-            from {
-                opacity: 0;
-                transform: translateY(-30px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-        
-        @keyframes fadeInUp {
-            from {
-                opacity: 0;
-                transform: translateY(30px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-    </style>
 </head>
 <body>
     <header>
@@ -187,44 +22,85 @@
 
     <section class="hero">
         <h1>Welcome to Melg Hotel</h1>
-        <p>Experience luxury and comfort like never before</p>
-        <a href="/booking" class="btn">Book Now</a>
+        <p>Your Sanctuary of Elegance and Family Comfort</p>
     </section>
 
+    <div class="dashboard">
+        <div class="dashboard-grid">
+            <a href="/booking" class="dashboard-card">
+                <h3>📅</h3>
+                <h3>Book Now</h3>
+                <p>Reserve your perfect room today</p>
+            </a>
+            <a href="/services" class="dashboard-card">
+                <h3>🏨</h3>
+                <h3>Our Services</h3>
+                <p>Explore our premium amenities</p>
+            </a>
+            <a href="/food-drinks" class="dashboard-card">
+                <h3>🍽️</h3>
+                <h3>Dining & Bar</h3>
+                <p>Exquisite culinary experiences</p>
+            </a>
+            <a href="/login" class="dashboard-card">
+                <h3>👤</h3>
+                <h3>Guest Login</h3>
+                <p>Access your account</p>
+            </a>
+        </div>
+    </div>
+
     <div class="container">
-        <h2 class="section-title">Why Choose Us?</h2>
+        <div class="about-section">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect fill='%231e5f4a' width='400' height='300'/%3E%3Ccircle cx='100' cy='70' r='30' fill='%23FFD700' opacity='0.8'/%3E%3Ccircle cx='200' cy='80' r='35' fill='%232a7d63' opacity='0.6'/%3E%3Ccircle cx='320' cy='90' r='25' fill='%23FFD700' opacity='0.7'/%3E%3Crect x='50' y='140' width='60' height='70' fill='%23e8d5c4'/%3E%3Crect x='130' y='130' width='50' height='80' fill='%23f4dcc8'/%3E%3Crect x='200' y='135' width='55' height='75' fill='%23f0d9c4'/%3E%3Crect x='280' y='145' width='50' height='65' fill='%23e8d5c4'/%3E%3Ctext x='200' y='260' text-anchor='middle' fill='white' font-size='18' font-weight='bold'%3EFamily at Melg Hotel%3C/text%3E%3C/svg%3E" alt="Happy Family at Melg Hotel" style="max-width: 100%;">
+            <div class="about-text">
+                <h2>Your Home Away From Home</h2>
+                <p>At Melg Hotel, we believe every guest deserves the warmth and comfort of family. Our commitment is to provide not just a place to stay, but a cherished memory that will last a lifetime.</p>
+                <p>For over a decade, families have trusted us with their most precious vacation moments. Our emerald-inspired elegance and golden hospitality create the perfect backdrop for unforgettable experiences.</p>
+                <p>Whether you're celebrating a milestone or seeking a peaceful retreat, our dedicated team ensures every detail reflects our passion for excellence and genuine care for your wellbeing.</p>
+            </div>
+        </div>
+
+        <h2 class="section-title">Why Choose Melg Hotel?</h2>
         
         <div class="features">
             <div class="feature-card">
-                <h3>🏆 Luxury Rooms</h3>
-                <p>Experience the finest accommodations with world-class amenities and stunning views.</p>
+                <div class="feature-icon">👑</div>
+                <h3>Luxury Rooms</h3>
+                <p>Experience the finest accommodations with world-class amenities, premium bedding, and breathtaking views.</p>
             </div>
             <div class="feature-card">
-                <h3>🍴 Fine Dining</h3>
-                <p>Enjoy exquisite cuisine prepared by award-winning chefs from around the world.</p>
+                <div class="feature-icon">👨‍🍳</div>
+                <h3>Fine Dining</h3>
+                <p>Award-winning chefs prepare exquisite cuisine from around the world in our elegant restaurants.</p>
             </div>
             <div class="feature-card">
-                <h3>🛏️ Comfort First</h3>
-                <p>Every room is designed with your comfort in mind, featuring premium bedding and modern facilities.</p>
+                <div class="feature-icon">⭐</div>
+                <h3>Premium Comfort</h3>
+                <p>Every room is designed with your comfort in mind featuring modern technology and elegant furnishings.</p>
             </div>
             <div class="feature-card">
-                <h3>💆 Spa & Wellness</h3>
-                <p>Relax and rejuvenate at our full-service spa with professional therapists.</p>
+                <div class="feature-icon">💆</div>
+                <h3>Spa & Wellness</h3>
+                <p>Relax and rejuvenate at our full-service spa with professional therapists and holistic treatments.</p>
             </div>
             <div class="feature-card">
-                <h3>🎯 24/7 Service</h3>
-                <p>Our dedicated staff is available round the clock to cater to your every need.</p>
+                <div class="feature-icon">🎯</div>
+                <h3>24/7 Concierge</h3>
+                <p>Our dedicated staff is available round the clock to cater to your every need and desire.</p>
             </div>
             <div class="feature-card">
-                <h3>📍 Prime Location</h3>
-                <p>Situated in the heart of the city with easy access to attractions and transport.</p>
+                <div class="feature-icon">📍</div>
+                <h3>Prime Location</h3>
+                <p>Situated in the heart of the city with easy access to attractions, shopping, and fine dining.</p>
             </div>
         </div>
     </div>
 
     <footer>
         <p>&copy; 2026 Melg Hotel. All rights reserved.</p>
-        <p>Contact us: info@melghotel.com | +1 (555) 123-4567</p>
+        <p>Contact: info@melghotel.com | +1 (555) 123-4567</p>
+        <p>Experience Elegance. Embrace Comfort. Create Memories.</p>
     </footer>
 </body>
 </html>

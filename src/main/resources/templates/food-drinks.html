@@ -4,226 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Food & Drinks - Melg Hotel</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            color: #333;
-            line-height: 1.6;
-        }
-        
-        header {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            padding: 1rem 0;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-        }
-        
-        nav {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 0 20px;
-        }
-        
-        .logo {
-            font-size: 28px;
-            font-weight: bold;
-        }
-        
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin-left: 30px;
-            transition: opacity 0.3s ease;
-        }
-        
-        nav a:hover {
-            opacity: 0.8;
-        }
-        
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 60px 20px;
-        }
-        
-        h1 {
-            text-align: center;
-            color: #667eea;
-            margin-bottom: 50px;
-            font-size: 40px;
-        }
-        
-        .restaurant-section {
-            margin-bottom: 80px;
-        }
-        
-        .section-title {
-            color: #764ba2;
-            font-size: 28px;
-            margin-bottom: 30px;
-            padding-bottom: 15px;
-            border-bottom: 3px solid #667eea;
-        }
-        
-        .restaurant-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 30px;
-            margin-bottom: 60px;
-        }
-        
-        .restaurant-card {
-            background: white;
-            border-radius: 10px;
-            overflow: hidden;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-            transition: transform 0.3s ease;
-        }
-        
-        .restaurant-card:hover {
-            transform: translateY(-8px);
-            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
-        }
-        
-        .restaurant-header {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            padding: 20px;
-        }
-        
-        .restaurant-header h3 {
-            font-size: 22px;
-            margin-bottom: 5px;
-        }
-        
-        .cuisine-type {
-            font-size: 14px;
-            opacity: 0.9;
-        }
-        
-        .restaurant-content {
-            padding: 20px;
-        }
-        
-        .restaurant-info {
-            margin-bottom: 15px;
-            font-size: 14px;
-            color: #666;
-        }
-        
-        .restaurant-info p {
-            margin-bottom: 8px;
-        }
-        
-        .hours {
-            background: #f5f5f5;
-            padding: 10px;
-            border-radius: 5px;
-            font-size: 13px;
-        }
-        
-        .menu-section {
-            margin: 30px 0;
-            background: #f9f9f9;
-            padding: 40px 20px;
-            border-radius: 10px;
-        }
-        
-        .menu-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 20px;
-        }
-        
-        .menu-item {
-            background: white;
-            padding: 20px;
-            border-radius: 8px;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
-        }
-        
-        .menu-item h4 {
-            color: #764ba2;
-            margin-bottom: 8px;
-        }
-        
-        .menu-item .description {
-            font-size: 13px;
-            color: #666;
-            margin-bottom: 10px;
-        }
-        
-        .menu-item .price {
-            color: #667eea;
-            font-weight: bold;
-            font-size: 16px;
-        }
-        
-        .special-offers {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            padding: 40px;
-            border-radius: 10px;
-            margin: 60px 0;
-        }
-        
-        .special-offers h2 {
-            margin-bottom: 25px;
-            font-size: 28px;
-        }
-        
-        .offer-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 20px;
-        }
-        
-        .offer-card {
-            background: rgba(255,255,255,0.1);
-            padding: 20px;
-            border-radius: 8px;
-            border: 2px solid rgba(255,255,255,0.3);
-        }
-        
-        .offer-card h4 {
-            margin-bottom: 10px;
-        }
-        
-        .reservation-btn {
-            display: inline-block;
-            background: white;
-            color: #667eea;
-            padding: 10px 20px;
-            border-radius: 5px;
-            text-decoration: none;
-            margin-top: 20px;
-            cursor: pointer;
-            border: none;
-            font-weight: bold;
-            transition: 0.3s;
-        }
-        
-        .reservation-btn:hover {
-            background: #f5f5f5;
-        }
-        
-        footer {
-            background-color: #333;
-            color: white;
-            text-align: center;
-            padding: 30px 20px;
-            margin-top: 60px;
-        }
-    </style>
+    <link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
     <header>
@@ -240,150 +21,109 @@
     </header>
 
     <div class="container">
-        <h1>🍽️ Food & Dining</h1>
+        <h1 style="text-align: center; color: #1e5f4a; margin: 40px 0; font-size: 42px;">🍽️ Food & Dining</h1>
 
-        <!-- Fine Dining Restaurants -->
-        <div class="restaurant-section">
-            <h2 class="section-title">Fine Dining Experiences</h2>
-            
-            <div class="restaurant-grid">
-                <!-- La Bella Vista -->
-                <div class="restaurant-card">
-                    <div class="restaurant-header">
-                        <h3>La Bella Vista</h3>
-                        <div class="cuisine-type">Italian & European</div>
+        <h2 class="section-title">Fine Dining Experiences</h2>
+        
+        <div class="restaurant-grid">
+            <div class="restaurant-card">
+                <div class="restaurant-header">
+                    <h3>La Bella Vista</h3>
+                    <div class="cuisine-type">Italian & European</div>
+                </div>
+                <div class="restaurant-content">
+                    <p>Exquisite Italian cuisine prepared by world-renowned chefs. Fine dining with extensive wine selection.</p>
+                    <div class="restaurant-info">
+                        <p><strong>⭐ Rating:</strong> 5/5 (Prix Fixe: $85)</p>
+                        <p><strong>👥 Capacity:</strong> 80 guests</p>
                     </div>
-                    <div class="restaurant-content">
-                        <p style="margin-bottom: 15px;">Indulge in exquisite Italian cuisine prepared by our world-renowned chef. Fine dining with an extensive wine selection.</p>
-                        <div class="restaurant-info">
-                            <p><strong>⭐ Rating:</strong> 5/5 (Prix Fixe Menu: $85)</p>
-                            <p><strong>👥 Capacity:</strong> 80 guests</p>
-                        </div>
-                        <div class="hours">
-                            <strong>Hours:</strong><br>
-                            Lunch: 12 PM - 3 PM<br>
-                            Dinner: 6 PM - 11 PM<br>
-                            Closed: Mondays
-                        </div>
+                    <div class="hours"><strong>Hours:</strong><br>Lunch: 12 PM - 3 PM<br>Dinner: 6 PM - 11 PM</div>
+                </div>
+            </div>
+
+            <div class="restaurant-card">
+                <div class="restaurant-header">
+                    <h3>Sakura</h3>
+                    <div class="cuisine-type">Japanese & Asian Fusion</div>
+                </div>
+                <div class="restaurant-content">
+                    <p>Traditional Japanese with modern fusion. Talented teppanyaki chefs and premium sushi bar.</p>
+                    <div class="restaurant-info">
+                        <p><strong>⭐ Rating:</strong> 4.8/5 (Omakase: $120)</p>
+                        <p><strong>👥 Capacity:</strong> 60 guests</p>
+                    </div>
+                    <div class="hours"><strong>Hours:</strong><br>Lunch: 11:30 AM - 2:30 PM<br>Dinner: 5:30 PM - 10:30 PM</div>
+                </div>
+            </div>
+
+            <div class="restaurant-card">
+                <div class="restaurant-header">
+                    <h3>The Mediterranean</h3>
+                    <div class="cuisine-type">Mediterranean & Seafood</div>
+                </div>
+                <div class="restaurant-content">
+                    <p>Fresh seafood and Mediterranean delicacies in elegant seaside setting.</p>
+                    <div class="restaurant-info">
+                        <p><strong>⭐ Rating:</strong> 4.9/5 (Special: $75)</p>
+                        <p><strong>👥 Capacity:</strong> 100 guests</p>
+                    </div>
+                    <div class="hours"><strong>Hours:</strong><br>Lunch: 12 PM - 3 PM<br>Dinner: 6 PM - 11 PM</div>
+                </div>
+            </div>
+        </div>
+
+        <h2 class="section-title">Casual Dining & Cafés</h2>
+        
+        <div class="restaurant-grid">
+            <div class="restaurant-card">
+                <div class="restaurant-header">
+                    <h3>The Terrace Café</h3>
+                    <div class="cuisine-type">International & Comfort Food</div>
+                </div>
+                <div class="restaurant-content">
+                    <p>Relaxed atmosphere with diverse menu for breakfasts, lunches, and casual dinners.</p>
+                    <div class="restaurant-info">
+                        <p><strong>💰 Budget:</strong> $12-25</p>
+                        <p><strong>👥 Capacity:</strong> 120 guests</p>
                     </div>
                 </div>
+            </div>
 
-                <!-- Sakura -->
-                <div class="restaurant-card">
-                    <div class="restaurant-header">
-                        <h3>Sakura</h3>
-                        <div class="cuisine-type">Japanese & Asian Fusion</div>
-                    </div>
-                    <div class="restaurant-content">
-                        <p style="margin-bottom: 15px;">Experience traditional Japanese cuisine with modern fusion. Featuring our talented teppanyaki chefs and sushi bar.</p>
-                        <div class="restaurant-info">
-                            <p><strong>⭐ Rating:</strong> 4.8/5 (Omakase: $120)</p>
-                            <p><strong>👥 Capacity:</strong> 60 guests</p>
-                        </div>
-                        <div class="hours">
-                            <strong>Hours:</strong><br>
-                            Lunch: 11:30 AM - 2:30 PM<br>
-                            Dinner: 5:30 PM - 10:30 PM
-                        </div>
+            <div class="restaurant-card">
+                <div class="restaurant-header">
+                    <h3>Melg Coffee House</h3>
+                    <div class="cuisine-type">Café & Pastries</div>
+                </div>
+                <div class="restaurant-content">
+                    <p>Artisanal coffee, fresh pastries, and light snacks. Your perfect morning destination.</p>
+                    <div class="restaurant-info">
+                        <p><strong>💰 Budget:</strong> $5-15</p>
+                        <p><strong>👥 Seating:</strong> 40 guests</p>
                     </div>
                 </div>
+            </div>
 
-                <!-- The Mediterranean -->
-                <div class="restaurant-card">
-                    <div class="restaurant-header">
-                        <h3>The Mediterranean</h3>
-                        <div class="cuisine-type">Mediterranean & Seafood</div>
-                    </div>
-                    <div class="restaurant-content">
-                        <p style="margin-bottom: 15px;">Fresh seafood and Mediterranean delicacies in an elegant seaside setting. Watch the sunset while you dine.</p>
-                        <div class="restaurant-info">
-                            <p><strong>⭐ Rating:</strong> 4.9/5 (Special: $75)</p>
-                            <p><strong>👥 Capacity:</strong> 100 guests</p>
-                        </div>
-                        <div class="hours">
-                            <strong>Hours:</strong><br>
-                            Lunch: 12 PM - 3 PM<br>
-                            Dinner: 6 PM - 11 PM
-                        </div>
+            <div class="restaurant-card">
+                <div class="restaurant-header">
+                    <h3>Poolside Bar & Grill</h3>
+                    <div class="cuisine-type">Grilled & Light Bites</div>
+                </div>
+                <div class="restaurant-content">
+                    <p>Chilled drinks, grilled specialties, and refresh cocktails by the pool.</p>
+                    <div class="restaurant-info">
+                        <p><strong>💰 Budget:</strong> $10-30</p>
+                        <p><strong>👥 Capacity:</strong> 80 guests</p>
                     </div>
                 </div>
             </div>
         </div>
 
-        <!-- Casual Dining -->
-        <div class="restaurant-section">
-            <h2 class="section-title">Casual Dining & Cafés</h2>
-            
-            <div class="restaurant-grid">
-                <!-- The Terrace -->
-                <div class="restaurant-card">
-                    <div class="restaurant-header">
-                        <h3>The Terrace Café</h3>
-                        <div class="cuisine-type">International & Comfort Food</div>
-                    </div>
-                    <div class="restaurant-content">
-                        <p style="margin-bottom: 15px;">Relaxed atmosphere with a diverse menu. Perfect for breakfasts, lunches, and casual dinners.</p>
-                        <div class="restaurant-info">
-                            <p><strong>💰 Budget:</strong> $12-25</p>
-                            <p><strong>👥 Capacity:</strong> 120 guests</p>
-                        </div>
-                        <div class="hours">
-                            <strong>Hours:</strong><br>
-                            Breakfast: 6 AM - 11 AM<br>
-                            All Day: 11 AM - 9 PM
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Coffee House -->
-                <div class="restaurant-card">
-                    <div class="restaurant-header">
-                        <h3>Melg Coffee House</h3>
-                        <div class="cuisine-type">Café & Pastries</div>
-                    </div>
-                    <div class="restaurant-content">
-                        <p style="margin-bottom: 15px;">Artisanal coffee, fresh pastries, and light snacks. Your perfect morning destination.</p>
-                        <div class="restaurant-info">
-                            <p><strong>💰 Budget:</strong> $5-15</p>
-                            <p><strong>👥 Seating:</strong> 40 guests</p>
-                        </div>
-                        <div class="hours">
-                            <strong>Hours:</strong><br>
-                            Daily: 6 AM - 8 PM<br>
-                            (Open 24 hrs for in-room service)
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Pool Bar -->
-                <div class="restaurant-card">
-                    <div class="restaurant-header">
-                        <h3>Poolside Bar & Grill</h3>
-                        <div class="cuisine-type">Grilled & Light Bites</div>
-                    </div>
-                    <div class="restaurant-content">
-                        <p style="margin-bottom: 15px;">Chilled drinks, grilled specialties, and refreshing cocktails by the pool.</p>
-                        <div class="restaurant-info">
-                            <p><strong>💰 Budget:</strong> $10-30</p>
-                            <p><strong>👥 Capacity:</strong> 80 guests</p>
-                        </div>
-                        <div class="hours">
-                            <strong>Hours:</strong><br>
-                            Seasonal: 10 AM - 10 PM<br>
-                            (Weather dependent)
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- Featured Menu -->
         <div class="menu-section">
             <h2 class="section-title">Chef's Special Menu</h2>
             <div class="menu-grid">
                 <div class="menu-item">
                     <h4>🦞 Lobster Thermidor</h4>
-                    <div class="description">Classic French preparation with cognac and herbs</div>
+                    <div class="description">Classic French with cognac and herbs</div>
                     <div class="price">$45</div>
                 </div>
                 <div class="menu-item">
@@ -414,8 +154,7 @@
             </div>
         </div>
 
-        <!-- Drink Menu -->
-        <div class="restaurant-section">
+        <div class="menu-section">
             <h2 class="section-title">🍷 Beverages & Cocktails</h2>
             <div class="menu-grid">
                 <div class="menu-item">
@@ -451,24 +190,22 @@
             </div>
         </div>
 
-        <!-- Special Offers -->
         <div class="special-offers">
             <h2>✨ Special Offers</h2>
             <div class="offer-grid">
                 <div class="offer-card">
                     <h4>Happy Hour</h4>
-                    <p>5 PM - 7 PM Daily | 50% off select cocktails & appetizers</p>
+                    <p>5 PM - 7 PM Daily | 50% off select cocktails</p>
                 </div>
                 <div class="offer-card">
                     <h4>Wine Night</h4>
-                    <p>Every Thursday | Wine pairing dinners at La Bella Vista</p>
+                    <p>Every Thursday | Wine pairing dinners</p>
                 </div>
                 <div class="offer-card">
                     <h4>Brunch Bundle</h4>
-                    <p>Weekends | Breakfast + Welcome Mimosa for 2</p>
+                    <p>Weekends | Breakfast + Welcome Mimosa</p>
                 </div>
             </div>
-            <button class="reservation-btn">Make a Reservation</button>
         </div>
     </div>
 
